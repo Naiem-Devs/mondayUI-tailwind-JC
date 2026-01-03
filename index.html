@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<!-- Title -->
+		<title>Home | Your title</title>
+		<!-- favicon -->
+		<link rel="shortcut icon" type="image/x-icon" href="assets/img/icon/favicon.png" />
+
+		<!-- vendor css -->
+		<link rel="stylesheet" href="assets/fontawesome/fontawesome.min.css" />
+		<link rel="stylesheet" href="assets/css/aos.css" />
+		<link rel="stylesheet" href="assets/css/swiper-bundle.min.css" />
+		<!-- main css -->
+		<link rel="stylesheet" href="assets/css/style.css" />
+	</head>
+
+	<body>
+		<!-- offcanvas menu start -->
+		<div class="offcanvas fixed top-0 left-0 w-80 max-w-full h-screen z-1000 bg-white flex flex-col -translate-x-100 [.show]:translate-x-0 transition-all duration-500 text-sm]">
+			<div class="p-4 flex items-center justify-between">
+				<!-- logo -->
+				<a href="index.html" class="inline-block"><img src="assets/img/logo.svg" alt="logo" /></a>
+
+				<button type="button" title="Close Offcanvas" class="offcanvas__close text-2xl">
+					<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+						<path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+					</svg>
+				</button>
+			</div>
+			<div class="p-4">
+				<div class="accordion [&>.accordion-item>button]:flex [&>.accordion-item>button]:items-center [&>.accordion-item>button]:w-full [&>.accordion-item>button]:py-2.5 [&>.accordion-item>button]:border-b [&>.accordion-item>button]:border-b-gray-200 [&>.accordion-item>button]:text-left [&>.accordion-item>button]:gap-3">
+					<div class="accordion-item">
+						<button type="button" class="accordion-button">
+							<span class="grow">Products</span>
+							<span class="accordion-icon shrink-0 transition-all duration-300"><img src="assets/img/icon/v-arrow.svg" alt="plus" class="w-3" /></span>
+						</button>
+						<div class="accordion-body overflow-hidden max-h-0 duration-500 transition-all">
+							<div>
+								<ul class="flex flex-col gap-3 py-3 pl-4">
+									<li><a href="">Products</a></li>
+									<li><a href="">Products</a></li>
+									<li><a href="">Products</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="accordion-item">
+						<button type="button" class="accordion-button">
+							<span class="grow">Teams</span>
+							<span class="accordion-icon shrink-0 transition-all duration-300"><img src="assets/img/icon/v-arrow.svg" alt="plus" class="w-3" /></span>
+						</button>
+						<div class="accordion-body overflow-hidden max-h-0 duration-500 transition-all">
+							<div>
+								<ul class="flex flex-col gap-3 py-3 pl-4">
+									<li><a href="">Teams</a></li>
+									<li><a href="">Teams</a></li>
+									<li><a href="">Teams</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="accordion-item">
+						<button type="button" class="accordion-button">
+							<span class="grow">Platform</span>
+							<span class="accordion-icon shrink-0 transition-all duration-300"><img src="assets/img/icon/v-arrow.svg" alt="plus" class="w-3" /></span>
+						</button>
+						<div class="accordion-body overflow-hidden max-h-0 duration-500 transition-all">
+							<div>
+								<ul class="flex flex-col gap-3 py-3 pl-4">
+									<li><a href="">Platform</a></li>
+									<li><a href="">Platform</a></li>
+									<li><a href="">Platform</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="accordion-item">
+						<button type="button" class="accordion-button">
+							<span class="grow">Resources</span>
+							<span class="accordion-icon shrink-0 transition-all duration-300"><img src="assets/img/icon/v-arrow.svg" alt="plus" class="w-3" /></span>
+						</button>
+						<div class="accordion-body overflow-hidden max-h-0 duration-500 transition-all">
+							<div>
+								<ul class="flex flex-col gap-3 py-3 pl-4">
+									<li><a href="">Resources</a></li>
+									<li><a href="">Resources</a></li>
+									<li><a href="">Resources</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="grow overflow-y-auto p-4">
+				<ul class="flex flex-col gap-4">
+					<li><a href="#" class="hover:text-theme">Pricing</a></li>
+					<li><a href="#" class="hover:text-theme">Contact sales</a></li>
+					<li><a href="#" class="hover:text-theme">Log in</a></li>
+				</ul>
+				<a href="#" class="flex items-center justify-center gap-3 w-full text-center px-8 py-2 mt-10 rounded-full font-medium text-white bg-theme hover:bg-plum-900">Get Started <img src="assets/img/icon/right-arrow-btn.svg" class="w-3" alt="" /></a>
+			</div>
+		</div>
+
+		<!-- offcanvas overlay -->
+		<div class="fixed inset-0 bg-black/70 z-990 cursor-pointer opacity-0 invisible [.show]:opacity-100 [.show]:visible transition-all duration-500" id="offcanvas-overlay"></div>
+		<!-- offcanvas menu end -->
+
+		<!-- header section start -->
+		<header>
+			<div class="container">
+				<div class="flex items-center justify-between h-15 lg:h-18">
+					<div class="flex items-center gap-4 xl:gap-10">
+						<!-- logo -->
+						<a href="index.html" class=" "><img src="assets/img/logo.svg" alt="" /></a>
+						<ul class="hidden lg:flex gap-0 xl:gap-1">
+							<li>
+								<div class="relative inline-block group">
+									<!-- Trigger -->
+									<button class="flex items-center gap-2 text-[14px] font-light font-poppins text-[#535768] cursor-pointer py-2 pl-2 pr-7">
+										Products
+										<span class="absolute right-2 top-1/2 -translate-y-1/2">
+											<svg width="8" height="4" viewBox="0 0 8 4" fill="none" xmlns="http://www.w3.org/2000/svg">
+												<path
+													d="M0.0136719 0.307068C0.0136719 0.379803 0.0404961 0.45281 0.0944727 0.509685L3.30277 3.8818C3.32994 3.91041 3.36264 3.9332 3.39889 3.94878C3.43515 3.96436 3.47419 3.9724 3.51364 3.97242C3.59327 3.97242 3.66939 3.93988 3.72452 3.8818L6.93282 0.509685C7.04421 0.392709 7.03984 0.206799 6.92377 0.0950722C6.89616 0.0684544 6.86356 0.047564 6.82784 0.0336054C6.79212 0.0196469 6.754 0.0128962 6.71566 0.0137427C6.67732 0.0145891 6.63953 0.0230159 6.60446 0.0385372C6.56939 0.0540586 6.53774 0.0763675 6.51134 0.104178L3.51367 3.25489L0.516223 0.104451C0.404797 -0.0125528 0.220172 -0.0166543 0.103797 0.0950722C0.0752869 0.122529 0.0526102 0.155457 0.0371243 0.191883C0.0216384 0.22831 0.0136618 0.267487 0.0136719 0.307068Z"
+													fill="#323338"
+													stroke="#323338"
+													stroke-width="0.0273438" />
+											</svg>
+										</span>
+									</button>
+
+									<!-- Dropdown -->
+									<div class="absolute z-10 left-0 mt-2 w-40 bg-white rounded-lg shadow-lg border border-[#E5E7EB] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+										<ul class="py-1 text-[14px] font-light font-poppins text-[#535768]">
+											<li><a href="#" class="block px-4 py-2 hover:bg-theme hover:text-white">Option 1</a></li>
+											<li><a href="#" class="block px-4 py-2 hover:bg-theme hover:text-white">Option 2</a></li>
+											<li><a href="#" class="block px-4 py-2 hover:bg-theme hover:text-white">Option 3</a></li>
+										</ul>
+									</div>
+								</div>
+							</li>
+							<li>
+								<div class="relative inline-block group">
+									<!-- Trigger -->
+									<button class="flex items-center gap-2 text-[14px] font-light font-poppins text-[#535768] cursor-pointer py-2 pl-2 pr-7">
+										Teams
+										<span class="absolute right-2 top-1/2 -translate-y-1/2">
+											<svg width="8" height="4" viewBox="0 0 8 4" fill="none" xmlns="http://www.w3.org/2000/svg">
+												<path
+													d="M0.0136719 0.307068C0.0136719 0.379803 0.0404961 0.45281 0.0944727 0.509685L3.30277 3.8818C3.32994 3.91041 3.36264 3.9332 3.39889 3.94878C3.43515 3.96436 3.47419 3.9724 3.51364 3.97242C3.59327 3.97242 3.66939 3.93988 3.72452 3.8818L6.93282 0.509685C7.04421 0.392709 7.03984 0.206799 6.92377 0.0950722C6.89616 0.0684544 6.86356 0.047564 6.82784 0.0336054C6.79212 0.0196469 6.754 0.0128962 6.71566 0.0137427C6.67732 0.0145891 6.63953 0.0230159 6.60446 0.0385372C6.56939 0.0540586 6.53774 0.0763675 6.51134 0.104178L3.51367 3.25489L0.516223 0.104451C0.404797 -0.0125528 0.220172 -0.0166543 0.103797 0.0950722C0.0752869 0.122529 0.0526102 0.155457 0.0371243 0.191883C0.0216384 0.22831 0.0136618 0.267487 0.0136719 0.307068Z"
+													fill="#323338"
+													stroke="#323338"
+													stroke-width="0.0273438" />
+											</svg>
+										</span>
+									</button>
+
+									<!-- Dropdown -->
+									<div class="absolute z-10 left-0 mt-2 w-40 bg-white rounded-lg shadow-lg border border-[#E5E7EB] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+										<ul class="py-1 text-[14px] font-light font-poppins text-[#535768]">
+											<li><a href="#" class="block px-4 py-2 hover:bg-theme hover:text-white">Option 1</a></li>
+											<li><a href="#" class="block px-4 py-2 hover:bg-theme hover:text-white">Option 2</a></li>
+											<li><a href="#" class="block px-4 py-2 hover:bg-theme hover:text-white">Option 3</a></li>
+										</ul>
+									</div>
+								</div>
+							</li>
+							<li>
+								<div class="relative inline-block group">
+									<!-- Trigger -->
+									<button class="flex items-center gap-2 text-[14px] font-light font-poppins text-[#535768] cursor-pointer py-2 pl-2 pr-7">
+										Platform
+										<span class="absolute right-2 top-1/2 -translate-y-1/2">
+											<svg width="8" height="4" viewBox="0 0 8 4" fill="none" xmlns="http://www.w3.org/2000/svg">
+												<path
+													d="M0.0136719 0.307068C0.0136719 0.379803 0.0404961 0.45281 0.0944727 0.509685L3.30277 3.8818C3.32994 3.91041 3.36264 3.9332 3.39889 3.94878C3.43515 3.96436 3.47419 3.9724 3.51364 3.97242C3.59327 3.97242 3.66939 3.93988 3.72452 3.8818L6.93282 0.509685C7.04421 0.392709 7.03984 0.206799 6.92377 0.0950722C6.89616 0.0684544 6.86356 0.047564 6.82784 0.0336054C6.79212 0.0196469 6.754 0.0128962 6.71566 0.0137427C6.67732 0.0145891 6.63953 0.0230159 6.60446 0.0385372C6.56939 0.0540586 6.53774 0.0763675 6.51134 0.104178L3.51367 3.25489L0.516223 0.104451C0.404797 -0.0125528 0.220172 -0.0166543 0.103797 0.0950722C0.0752869 0.122529 0.0526102 0.155457 0.0371243 0.191883C0.0216384 0.22831 0.0136618 0.267487 0.0136719 0.307068Z"
+													fill="#323338"
+													stroke="#323338"
+													stroke-width="0.0273438" />
+											</svg>
+										</span>
+									</button>
+
+									<!-- Dropdown -->
+									<div class="absolute z-10 left-0 mt-2 w-40 bg-white rounded-lg shadow-lg border border-[#E5E7EB] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+										<ul class="py-1 text-[14px] font-light font-poppins text-[#535768]">
+											<li><a href="#" class="block px-4 py-2 hover:bg-theme hover:text-white">Option 1</a></li>
+											<li><a href="#" class="block px-4 py-2 hover:bg-theme hover:text-white">Option 2</a></li>
+											<li><a href="#" class="block px-4 py-2 hover:bg-theme hover:text-white">Option 3</a></li>
+										</ul>
+									</div>
+								</div>
+							</li>
+							<li>
+								<div class="relative inline-block group">
+									<!-- Trigger -->
+									<button class="flex items-center gap-2 text-[14px] font-light font-poppins text-[#535768] cursor-pointer py-2 pl-2 pr-7">
+										Resources
+										<span class="absolute right-2 top-1/2 -translate-y-1/2">
+											<svg width="8" height="4" viewBox="0 0 8 4" fill="none" xmlns="http://www.w3.org/2000/svg">
+												<path
+													d="M0.0136719 0.307068C0.0136719 0.379803 0.0404961 0.45281 0.0944727 0.509685L3.30277 3.8818C3.32994 3.91041 3.36264 3.9332 3.39889 3.94878C3.43515 3.96436 3.47419 3.9724 3.51364 3.97242C3.59327 3.97242 3.66939 3.93988 3.72452 3.8818L6.93282 0.509685C7.04421 0.392709 7.03984 0.206799 6.92377 0.0950722C6.89616 0.0684544 6.86356 0.047564 6.82784 0.0336054C6.79212 0.0196469 6.754 0.0128962 6.71566 0.0137427C6.67732 0.0145891 6.63953 0.0230159 6.60446 0.0385372C6.56939 0.0540586 6.53774 0.0763675 6.51134 0.104178L3.51367 3.25489L0.516223 0.104451C0.404797 -0.0125528 0.220172 -0.0166543 0.103797 0.0950722C0.0752869 0.122529 0.0526102 0.155457 0.0371243 0.191883C0.0216384 0.22831 0.0136618 0.267487 0.0136719 0.307068Z"
+													fill="#323338"
+													stroke="#323338"
+													stroke-width="0.0273438" />
+											</svg>
+										</span>
+									</button>
+
+									<!-- Dropdown -->
+									<div class="absolute z-10 left-0 mt-2 w-40 bg-white rounded-lg shadow-lg border border-[#E5E7EB] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+										<ul class="py-1 text-[14px] font-light font-poppins text-[#535768]">
+											<li><a href="#" class="block px-4 py-2 hover:bg-theme hover:text-white">Option 1</a></li>
+											<li><a href="#" class="block px-4 py-2 hover:bg-theme hover:text-white">Option 2</a></li>
+											<li><a href="#" class="block px-4 py-2 hover:bg-theme hover:text-white">Option 3</a></li>
+										</ul>
+									</div>
+								</div>
+							</li>
+						</ul>
+					</div>
+					<!-- nav -->
+					<nav class="hidden lg:block">
+						<ul class="flex items-center gap-3 xl:gap-5">
+							<li><a href="" class="text-sm text-[#535768] font-light hover:text-black">Pricing</a></li>
+							<li><a href="" class="text-sm text-[#535768] font-light hover:text-black">Contact sales</a></li>
+							<li><a href="" class="text-sm text-[#535768] font-light hover:text-black">Log in</a></li>
+							<li>
+								<a href="" class="theme-btn text-[13px]! h-10 px-4.5! py-2.5! w-max">Get Started <img src="assets/img/icon/right-arrow-btn.svg" class="w-3" alt="" /></a>
+							</li>
+						</ul>
+					</nav>
+					<button type="button" class="offcanvas-toggle lg:hidden"><img class="w-6" src="assets/img/icon/bars.svg" alt="bars" /></button>
+				</div>
+			</div>
+		</header>
+		<!-- header section start -->
+
+		<main>
+			<!-- section start -->
+			<section class="text-white bg-[linear-gradient(0deg,#000133_0%,#0F1048_100%)] relative text-center pt-25 lg:pt-32 pb-20 lg:pb-52">
+				<div class="absolute left-0 top-0 w-full h-auto p-3 md:h-14 lg:h-18 content-center text-center text-white bg-[#452AEA]">
+					<p class="m-0 text-xs md:text-sm lg:text-base leading-tight"><img src="assets/img/g-2.png" class="w-6 md:w-9 inline-block mx-1" alt="" />monday.com tops G2’s <b class="font-semibold">Best Global Software Companies</b> of 2023 🎉</p>
+					<button class="absolute top-3 right-3" type="button" onclick="this.parentElement.classList.add('hidden')"><img src="assets/img/icon/close-icon-white.svg" alt="" /></button>
+				</div>
+				<div class="container">
+					<div class="mb-12">
+						<h1 class="text-3xl md:text-5xl lg:text-[72px] text-transparent bg-clip-text bg-[linear-gradient(0deg,#FFFFFF_53.95%,#0B0B4A_100%)] mb-5 md:mb-9">
+							A platform built for a <br />
+							new way of working
+						</h1>
+						<p class="text-sm md:text-lg lg:text-[22px] leading-5.5 md:leading-tight">What would you like to manage with monday.com Work OS?</p>
+					</div>
+					<div class="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-9 md:grid-cols-5 lg:grid-cols-7 gap-4 mb-14">
+						<label for="hero-ck-1" class="relative border border-white/30 rounded-lg p-3 cursor-pointer hover:border-white">
+							<!-- Hidden checkbox -->
+							<input type="checkbox" id="hero-ck-1" class="peer hidden" />
+
+							<!-- Custom checkbox box -->
+							<div class="w-4 h-4 rounded-[4px] border border-white/30 flex items-center justify-center transition-all duration-200 peer-checked:bg-[#4F46E5] peer-checked:border-[#4F46E5] peer-checked:[&_svg]:opacity-100">
+								<svg class="w-3 h-3 text-white opacity-0 transition-all duration-200" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+									<path d="M5 13l4 4L19 7" />
+								</svg>
+							</div>
+							<i class="w-10 h-10 content-center mx-auto mb-1 block"><img src="assets/img/icon/hero-ck-1.svg" alt="" /></i>
+							<span class="text-sm leading-tight block">Creative & design</span>
+						</label>
+						<label for="hero-ck-2" class="relative border border-white/30 rounded-lg p-3 cursor-pointer hover:border-white">
+							<!-- Hidden checkbox -->
+							<input type="checkbox" id="hero-ck-2" class="peer hidden" />
+
+							<!-- Custom checkbox box -->
+							<div class="w-4 h-4 rounded-[4px] border border-white/30 flex items-center justify-center transition-all duration-200 peer-checked:bg-[#4F46E5] peer-checked:border-[#4F46E5] peer-checked:[&_svg]:opacity-100">
+								<svg class="w-3 h-3 text-white opacity-0 transition-all duration-200" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+									<path d="M5 13l4 4L19 7" />
+								</svg>
+							</div>
+							<i class="w-10 h-10 content-center mx-auto mb-1 block"><img src="assets/img/icon/hero-ck-2.svg" alt="" /></i>
+							<span class="text-sm leading-tight block">Software development</span>
+						</label>
+						<label for="hero-ck-3" class="relative border border-white/30 rounded-lg p-3 cursor-pointer hover:border-white">
+							<!-- Hidden checkbox -->
+							<input type="checkbox" id="hero-ck-3" class="peer hidden" />
+
+							<!-- Custom checkbox box -->
+							<div class="w-4 h-4 rounded-[4px] border border-white/30 flex items-center justify-center transition-all duration-200 peer-checked:bg-[#4F46E5] peer-checked:border-[#4F46E5] peer-checked:[&_svg]:opacity-100">
+								<svg class="w-3 h-3 text-white opacity-0 transition-all duration-200" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+									<path d="M5 13l4 4L19 7" />
+								</svg>
+							</div>
+							<i class="w-10 h-10 content-center mx-auto mb-1 block"><img src="assets/img/icon/hero-ck-3.svg" alt="" /></i>
+							<span class="text-sm leading-tight block">Marketing</span>
+						</label>
+						<label for="hero-ck-4" class="relative border border-white/30 rounded-lg p-3 cursor-pointer hover:border-white">
+							<!-- Hidden checkbox -->
+							<input type="checkbox" id="hero-ck-4" class="peer hidden" />
+
+							<!-- Custom checkbox box -->
+							<div class="w-4 h-4 rounded-[4px] border border-white/30 flex items-center justify-center transition-all duration-200 peer-checked:bg-[#4F46E5] peer-checked:border-[#4F46E5] peer-checked:[&_svg]:opacity-100">
+								<svg class="w-3 h-3 text-white opacity-0 transition-all duration-200" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+									<path d="M5 13l4 4L19 7" />
+								</svg>
+							</div>
+							<i class="w-10 h-10 content-center mx-auto mb-1 block"><img src="assets/img/icon/hero-ck-4.svg" alt="" /></i>
+							<span class="text-sm leading-tight block">Project management</span>
+						</label>
+						<label for="hero-ck-5" class="relative border border-white/30 rounded-lg p-3 cursor-pointer hover:border-white">
+							<!-- Hidden checkbox -->
+							<input type="checkbox" id="hero-ck-5" class="peer hidden" />
+
+							<!-- Custom checkbox box -->
+							<div class="w-4 h-4 rounded-[4px] border border-white/30 flex items-center justify-center transition-all duration-200 peer-checked:bg-[#4F46E5] peer-checked:border-[#4F46E5] peer-checked:[&_svg]:opacity-100">
+								<svg class="w-3 h-3 text-white opacity-0 transition-all duration-200" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+									<path d="M5 13l4 4L19 7" />
+								</svg>
+							</div>
+							<i class="w-10 h-10 content-center mx-auto mb-1 block"><img src="assets/img/icon/hero-ck-5.svg" alt="" /></i>
+							<span class="text-sm leading-tight block">Sales & CRM</span>
+						</label>
+						<label for="hero-ck-6" class="relative border border-white/30 rounded-lg p-3 cursor-pointer hover:border-white">
+							<!-- Hidden checkbox -->
+							<input type="checkbox" id="hero-ck-6" class="peer hidden" />
+
+							<!-- Custom checkbox box -->
+							<div class="w-4 h-4 rounded-[4px] border border-white/30 flex items-center justify-center transition-all duration-200 peer-checked:bg-[#4F46E5] peer-checked:border-[#4F46E5] peer-checked:[&_svg]:opacity-100">
+								<svg class="w-3 h-3 text-white opacity-0 transition-all duration-200" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+									<path d="M5 13l4 4L19 7" />
+								</svg>
+							</div>
+							<i class="w-10 h-10 content-center mx-auto mb-1 block"><img src="assets/img/icon/hero-ck-6.svg" alt="" /></i>
+							<span class="text-sm leading-tight block">Task management</span>
+						</label>
+						<label for="hero-ck-7" class="relative border border-white/30 rounded-lg p-3 cursor-pointer hover:border-white">
+							<!-- Hidden checkbox -->
+							<input type="checkbox" id="hero-ck-7" class="peer hidden" />
+
+							<!-- Custom checkbox box -->
+							<div class="w-4 h-4 rounded-[4px] border border-white/30 flex items-center justify-center transition-all duration-200 peer-checked:bg-[#4F46E5] peer-checked:border-[#4F46E5] peer-checked:[&_svg]:opacity-100">
+								<svg class="w-3 h-3 text-white opacity-0 transition-all duration-200" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+									<path d="M5 13l4 4L19 7" />
+								</svg>
+							</div>
+							<i class="w-10 h-10 content-center mx-auto mb-1 block"><img src="assets/img/icon/hero-ck-7.svg" alt="" /></i>
+							<span class="text-sm leading-tight block">HR</span>
+						</label>
+						<label for="hero-ck-8" class="relative border border-white/30 rounded-lg p-3 cursor-pointer hover:border-white">
+							<!-- Hidden checkbox -->
+							<input type="checkbox" id="hero-ck-8" class="peer hidden" />
+
+							<!-- Custom checkbox box -->
+							<div class="w-4 h-4 rounded-[4px] border border-white/30 flex items-center justify-center transition-all duration-200 peer-checked:bg-[#4F46E5] peer-checked:border-[#4F46E5] peer-checked:[&_svg]:opacity-100">
+								<svg class="w-3 h-3 text-white opacity-0 transition-all duration-200" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+									<path d="M5 13l4 4L19 7" />
+								</svg>
+							</div>
+							<i class="w-10 h-10 content-center mx-auto mb-1 block"><img src="assets/img/icon/hero-ck-8.svg" alt="" /></i>
+							<span class="text-sm leading-tight block">Operations</span>
+						</label>
+						<label for="hero-ck-9" class="relative border border-white/30 rounded-lg p-3 cursor-pointer hover:border-white">
+							<!-- Hidden checkbox -->
+							<input type="checkbox" id="hero-ck-9" class="peer hidden" />
+
+							<!-- Custom checkbox box -->
+							<div class="w-4 h-4 rounded-[4px] border border-white/30 flex items-center justify-center transition-all duration-200 peer-checked:bg-[#4F46E5] peer-checked:border-[#4F46E5] peer-checked:[&_svg]:opacity-100">
+								<svg class="w-3 h-3 text-white opacity-0 transition-all duration-200" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+									<path d="M5 13l4 4L19 7" />
+								</svg>
+							</div>
+							<i class="w-10 h-10 content-center mx-auto mb-1 block"><img src="assets/img/icon/hero-ck-9.svg" alt="" /></i>
+							<span class="text-sm leading-tight block"
+								>More <br />
+								workflows</span
+							>
+						</label>
+					</div>
+					<div class="text-center mb-10">
+						<a href="" class="mx-auto mb-3 theme-btn">Get Started <img src="assets/img/icon/right-arrow-btn.svg" alt="" /></a>
+						<p class="text-[13px] leading-tight">No credit card needed ✦ Unlimited time on Free plan</p>
+					</div>
+				</div>
+				<img src="assets/img/hero-slider.png" class="w-full" alt="" />
+			</section>
+			<!-- section end -->
+
+			<!-- section start -->
+			<section class="pt:15 md:pt-20 lg:pt-30">
+				<div class="container">
+					<div class="mb-40 text-center">
+						<p class="text-[22px] font-normal mb-6">Trusted by 152,000+ customers worldwide</p>
+						<div class="flex gap-10">
+							<i class="content-center block h-16"><img src="assets/img/brand-logo/brand-logo-1.svg" class="" /></i>
+							<i class="content-center block h-16"><img src="assets/img/brand-logo/brand-logo-2.svg" class="" /></i>
+							<i class="content-center block h-16"><img src="assets/img/brand-logo/brand-logo-3.svg" class="" /></i>
+						</div>
+					</div>
+					<div class="grid grid-cols-2 gap-6 gap-y-22">
+						<h2 class="">
+							The Work OS that lets you <br />
+							shape workflows, <b class="font-bold">your way</b>
+						</h2>
+						<div class="">
+							<p class="text-[22px] mb-9 leading-10">Boost your team’s alignment, efficiency, and productivity by customizing any workflow to fit your needs.</p>
+							<a href="" class="theme-btn">Get Started <img src="assets/img/icon/right-arrow-btn.svg" alt="" /></a>
+						</div>
+						<div class="">
+							<img src="assets/img/desh-img-1.png" alt="" />
+						</div>
+						<div class="">
+							<img src="assets/img/desh-img-2.png" alt="" />
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- section end -->
+
+			<!-- section start -->
+			<section class="">
+				<div class="container">
+					<div class=""></div>
+				</div>
+			</section>
+			<!-- section end -->
+
+			<!-- section start -->
+			<section class="">
+				<div class="container">
+					<div class=""></div>
+				</div>
+			</section>
+			<!-- section end -->
+		</main>
+		<footer class="pt-20 pb-10 md:pb-16 text-[#535768]">
+			<div class="container max-w-[1400px]!">
+				<div class="flex items-start justify-start lg:justify-between flex-wrap gap-10">
+					<div class="-mt-4">
+						<ul class="[&>li>a]:text-[13px] [&>li>a]:flex [&>li>a]:items-center [&>li>a]:mb-4 [&>li>a]:gap-2 [&>li>a]:transition-colors [&>li>a]:duration-200 [&>li>a:hover]:text-theme [&>li>a>i]:w-4.5 [&>li>a>i]:h-4.5 [&>li>a>i]:content-center [&>li>a>i]:inline-block">
+							<li>
+								<a href=""><img src="assets/img/logo.svg" alt="" /></a>
+							</li>
+							<li>
+								<a href="">Pricing</a>
+							</li>
+							<li>
+								<a href="">Contact us</a>
+							</li>
+							<li>
+								<a href="">Templates</a>
+							</li>
+							<li>
+								<a href="">SMB</a>
+							</li>
+							<li>
+								<a href="">Enterprise</a>
+							</li>
+							<li>
+								<a href="">Nonprofits</a>
+							</li>
+							<li>
+								<a href="">Apps marketplace</a>
+							</li>
+							<li>
+								<a href="">24/7 support</a>
+							</li>
+						</ul>
+					</div>
+					<div class="">
+						<ul class="[&>li>a]:text-[13px] [&>li>a]:flex [&>li>a]:items-center [&>li]:mb-4 [&>li>a]:gap-2 [&>li>a]:transition-colors [&>li>a]:duration-200 [&>li>a:hover]:text-theme [&>li>a>i]:w-4.5 [&>li>a>i]:h-4.5 [&>li>a>i]:content-center [&>li>a>i]:inline-block">
+							<li><h6 class="text-sm text-[#535768] font-medium">Features</h6></li>
+							<li>
+								<a href=""> Docs</a>
+							</li>
+							<li>
+								<a href=""> Integrations</a>
+							</li>
+							<li>
+								<a href=""> Automations</a>
+							</li>
+							<li>
+								<a href=""> Files</a>
+							</li>
+							<li>
+								<a href=""> Dashboards</a>
+							</li>
+							<li>
+								<a href=""> Kanban</a>
+							</li>
+							<li>
+								<a href=""> Gantt</a>
+							</li>
+						</ul>
+					</div>
+					<div class="">
+						<ul class="[&>li>a]:text-[13px] [&>li>a]:flex [&>li>a]:items-center [&>li]:mb-4 [&>li>a]:gap-2 [&>li>a]:transition-colors [&>li>a]:duration-200 [&>li>a:hover]:text-theme [&>li>a>i]:w-4.5 [&>li>a>i]:h-4.5 [&>li>a>i]:content-center [&>li>a>i]:inline-block">
+							<li><h6 class="text-sm text-[#535768] font-medium">monday products</h6></li>
+							<li>
+								<a href="">
+									<i>
+										<img src="assets/img/icon/f-nav-1.svg" alt="" />
+									</i>
+									monday work management
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<i>
+										<img src="assets/img/icon/f-nav-2.svg" alt="" />
+									</i>
+									monday sales CRM
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<i>
+										<img src="assets/img/icon/f-nav-3.svg" alt="" />
+									</i>
+									monday marketer
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<i>
+										<img src="assets/img/icon/f-nav-4.svg" alt="" />
+									</i>
+									monday projects
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<i>
+										<img src="assets/img/icon/f-nav-5.svg" alt="" />
+									</i>
+									monday dev
+								</a>
+							</li>
+							<li class="mt-6!">
+								<h6 class="text-sm text-[#535768] font-medium">More by monday.com</h6>
+							</li>
+							<li>
+								<a href="">
+									<i>
+										<img src="assets/img/icon/f-nav-6.svg" alt="" />
+									</i>
+									Canvas
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<i>
+										<img src="assets/img/icon/f-nav-7.svg" alt="" />
+									</i>
+									WorkForms
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div class="">
+						<ul class="[&>li>a]:text-[13px] [&>li>a]:flex [&>li>a]:items-center [&>li]:mb-4 [&>li>a]:gap-2 [&>li>a]:transition-colors [&>li>a]:duration-200 [&>li>a:hover]:text-theme [&>li>a>i]:w-4.5 [&>li>a>i]:h-4.5 [&>li>a>i]:content-center [&>li>a>i]:inline-block">
+							<li><h6 class="text-sm text-[#535768] font-medium">Use cases</h6></li>
+							<li>
+								<a href=""> Marketing</a>
+							</li>
+							<li>
+								<a href=""> Project management</a>
+							</li>
+							<li>
+								<a href=""> Sales</a>
+							</li>
+							<li>
+								<a href=""> Developers</a>
+							</li>
+							<li>
+								<a href=""> HR</a>
+							</li>
+							<li>
+								<a href=""> IT</a>
+							</li>
+							<li>
+								<a href=""> Operations</a>
+							</li>
+							<li>
+								<a href=""> Construction</a>
+							</li>
+						</ul>
+					</div>
+					<div class="">
+						<ul class="[&>li>a]:text-[13px] [&>li>a]:flex [&>li>a]:items-center [&>li]:mb-4 [&>li>a]:gap-2 [&>li>a]:transition-colors [&>li>a]:duration-200 [&>li>a:hover]:text-theme [&>li>a>i]:w-4.5 [&>li>a>i]:h-4.5 [&>li>a>i]:content-center [&>li>a>i]:inline-block">
+							<li><h6 class="text-sm text-[#535768] font-medium">Company</h6></li>
+							<li>
+								<a href=""> About us</a>
+							</li>
+							<li>
+								<a href=""> Careers - We're hiring!</a>
+							</li>
+							<li>
+								<a href=""> monday-U</a>
+							</li>
+							<li>
+								<a href=""> Press</a>
+							</li>
+							<li>
+								<a href=""> Customer stories</a>
+							</li>
+							<li>
+								<a href=""> Become a partner</a>
+							</li>
+							<li>
+								<a href=""> Sustainability & ESG</a>
+							</li>
+							<li>
+								<a href=""> Affiliates</a>
+							</li>
+							<li>
+								<a href=""> Digital Lift</a>
+							</li>
+							<li>
+								<a href=""> Investor relations</a>
+							</li>
+						</ul>
+					</div>
+					<div class="">
+						<ul class="[&>li>a]:text-[13px] [&>li>a]:flex [&>li>a]:items-center [&>li]:mb-4 [&>li>a]:gap-2 [&>li>a]:transition-colors [&>li>a]:duration-200 [&>li>a:hover]:text-theme [&>li>a>i]:w-4.5 [&>li>a>i]:h-4.5 [&>li>a>i]:content-center [&>li>a>i]:inline-block">
+							<li><h6 class="text-sm text-[#535768] font-medium">Resources</h6></li>
+							<li>
+								<a href=""> Help Center</a>
+							</li>
+							<li>
+								<a href=""> Community</a>
+							</li>
+							<li>
+								<a href=""> Blog</a>
+							</li>
+							<li>
+								<a href=""> Webinars</a>
+							</li>
+							<li>
+								<a href=""> Startup for startup</a>
+							</li>
+							<li>
+								<a href=""> Global events</a>
+							</li>
+							<li>
+								<a href=""> App development</a>
+							</li>
+							<li>
+								<a href=""> Find a partner</a>
+							</li>
+							<li>
+								<a href=""> Compare</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<hr class="mt-12 mb-10 border-[#DCDFEC]!" />
+				<div class="flex flex-col md:flex-row gap-8 items-center md:items-start">
+					<div class="flex flex-row md:flex-col items-center md:items-start gap-5 md:gap-0">
+						<div class="relative block mb-0 md:mb-6.5 w-max">
+							<img class="inline-block" src="assets/img/icon/earth-icon.svg" alt="" />
+							<select class="appearance-none bg-transparent text-[14px] font-light font-poppins text-[#535768] pr-7 pl-2 border-none outline-none focus:outline-none focus:ring-0 cursor-pointer">
+								<option class="text-[#535768] py-2 px-2 bg-white font-light">English</option>
+
+								<option class="text-[#535768] py-2 px-2 bg-white font-light">Option 1</option>
+
+								<option class="text-[#535768] py-2 px-2 bg-white font-light">Option 2</option>
+
+								<option class="text-[#535768] py-2 px-2 bg-white font-light">Option 3</option>
+							</select>
+
+							<!-- Arrow -->
+							<span class="pointer-events-none absolute right-2 top-1/2 -translate-y-1/2">
+								<svg width="8" height="4" viewBox="0 0 8 4" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path
+										d="M0.0136719 0.307068C0.0136719 0.379803 0.0404961 0.45281 0.0944727 0.509685L3.30277 3.8818C3.32994 3.91041 3.36264 3.9332 3.39889 3.94878C3.43515 3.96436 3.47419 3.9724 3.51364 3.97242C3.59327 3.97242 3.66939 3.93988 3.72452 3.8818L6.93282 0.509685C7.04421 0.392709 7.03984 0.206799 6.92377 0.0950722C6.89616 0.0684544 6.86356 0.047564 6.82784 0.0336054C6.79212 0.0196469 6.754 0.0128962 6.71566 0.0137427C6.67732 0.0145891 6.63953 0.0230159 6.60446 0.0385372C6.56939 0.0540586 6.53774 0.0763675 6.51134 0.104178L3.51367 3.25489L0.516223 0.104451C0.404797 -0.0125528 0.220172 -0.0166543 0.103797 0.0950722C0.0752869 0.122529 0.0526102 0.155457 0.0371243 0.191883C0.0216384 0.22831 0.0136618 0.267487 0.0136719 0.307068Z"
+										fill="#323338"
+										stroke="#323338"
+										stroke-width="0.0273438" />
+								</svg>
+							</span>
+						</div>
+						<img src="assets/img/com-logo.png" alt="" />
+					</div>
+					<div class="order-5 md:order-0">
+						<ul class="flex gap-4 mb-4 md:mb-8 justify-center md:justify-start [&>li>a]:block [&>li>a:hover]:scale-125">
+							<li>
+								<a href=""><img src="assets/img/icon/raddit.svg" alt="" /></a>
+							</li>
+							<li>
+								<a href=""><img src="assets/img/icon/linkdin.svg" alt="" /></a>
+							</li>
+							<li>
+								<a href=""><img src="assets/img/icon/facebook.svg" alt="" /></a>
+							</li>
+							<li>
+								<a href=""><img src="assets/img/icon/youtube.svg" alt="" /></a>
+							</li>
+							<li>
+								<a href=""><img src="assets/img/icon/twiter-x.svg" alt="" /></a>
+							</li>
+							<li>
+								<a href=""><img src="assets/img/icon/insta.svg" alt="" /></a>
+							</li>
+							<li>
+								<a href=""><img src="assets/img/icon/tiktok.svg" alt="" /></a>
+							</li>
+						</ul>
+						<ul class="flex gap-2 [&>li>a]:text-[13px] [&>li>a]:text-[#535768] [&>li>a:hover]:text-theme [&>li>a]:underline flex-wrap justify-center md:justify-start">
+							<li><a href="">Security</a></li>
+							<span class="font-extralight">|</span>
+							<li><a href="">Terms and privacy</a></li>
+							<span class="font-extralight">|</span>
+							<li><a href="">Privacy policy</a></li>
+							<span class="font-extralight">|</span>
+							<li><a href="">Status</a></li>
+							<li class="w-full md:w-auto text-center"><p class="text-[13px] text-[#535768] xl:ml-6">All Rights Reserved © monday.com</p></li>
+						</ul>
+					</div>
+					<div class="w-max mx-auto md:ml-auto mb-4 md:mb-0">
+						<div class="flex gap-4 mb-4 md:mb-6.5">
+							<a href=""><img src="assets/img/play-store-btn.svg" alt="" /></a>
+							<a href=""><img src="assets/img/app-store-btn.svg" alt="" /></a>
+						</div>
+						<a href="" class="text-[13px] underline flex items-center gap-2 justify-center md:justify-start"><img src="assets/img/icon/Accessibility.svg" alt="" /> Accessibility statement</a>
+					</div>
+				</div>
+			</div>
+		</footer>
+		<!-- vendor js -->
+		<script src="assets/js/jquery-3.7.1.min.js"></script>
+		<script src="assets/js/aos.js"></script>
+		<script src="assets/js/swiper-bundle.min.js"></script>
+		<!-- main js -->
+		<script src="assets/js/main.js"></script>
+	</body>
+</html>
